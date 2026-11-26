@@ -1,0 +1,37 @@
+name: daily closes
+on:
+  schedule:
+    - cron: "40 5 * * 1-5"    # 05:40 UTC (09:40 UAE), well before the 12:00 UAE runs
+    - cron: "10 7 * * 1-5"    # 07:10 UTC retry/refresh (GitHub schedules can run late)
+    - cron: "50 16 * * 1-5"   # 16:50 UTC: after the London close, for settling scores
+    - cron: "30 21 * * 1-5"   # 21:30 UTC: after the US close
+  workflow_dispatch:
+    inputs:
+      range:
+        description: "Yahoo range (e.g. 1y, 2y)"
+        default: "1y"
+permissions:
+  contents: write
+concurrency:
+  group: daily-closes
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch closes
+        env:
+          RANGE: ${{ github.event.inputs.range || '1y' }}
+        run: python3 fetch.py
+      - name: Commit
+        run: |
+          git config user.name "lse-prices bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data meta.json updated.txt
+          git diff --cached --quiet || git commit -m "closes $(date -u +%FT%H:%MZ)"
+          git push
