@@ -109,7 +109,7 @@ def main():
                 if c is None:
                     holes.append(d)
                     continue
-                rows[d] = (round(c, 6), round(a if a is not None else c, 6))
+                rows[d] = (round(c, 6), round(a if a is not None else c, 6), "")
             recent = sorted(h for h in holes if h >= (now.date() - dt.timedelta(days=14)).isoformat())
             if recent:
                 # Yahoo sometimes leaves a recent daily bar without a close: rebuild it from the hourly bars
@@ -125,7 +125,7 @@ def main():
                         if d in last:
                             prev = [k for k in sorted(rows) if k < d]
                             ratio = (rows[prev[-1]][1] / rows[prev[-1]][0]) if prev and rows[prev[-1]][0] else 1.0
-                            rows[d] = (round(last[d], 6), round(last[d] * ratio, 6)); filled.append(d)
+                            rows[d] = (round(last[d], 6), round(last[d] * ratio, 6), "hourly"); filled.append(d)
                 except Exception as e:  # noqa
                     m["hourly_error"] = str(e)[:120]
                 m["filled_from_hourly"] = filled
@@ -134,14 +134,14 @@ def main():
             old = {}
             if os.path.exists(path):
                 for row in csv.DictReader(open(path)):
-                    old[row["date"]] = (row["close"], row["adjclose"])
-            old.update({d: v for d, v in rows.items()})
+                    old[row["date"]] = (row["close"], row["adjclose"], row.get("src") or "")
+            old.update({d: v for d, v in rows.items() if not (v[2] == "hourly" and d in old and not old[d][2])})
             ks = sorted(old)
             with open(path, "w", newline="") as f:
                 w = csv.writer(f)
-                w.writerow(["date", "close", "adjclose"])
+                w.writerow(["date", "close", "adjclose", "src"])
                 for d in ks:
-                    w.writerow([d, old[d][0], old[d][1]])
+                    w.writerow([d, old[d][0], old[d][1], old[d][2]])
             mt = r.get("meta") or {}
             m.update({"currency": mt.get("currency"), "exchange": mt.get("exchangeName"), "name": mt.get("longName") or mt.get("shortName"),
                       "rows": len(ks), "first": ks[0] if ks else None, "last": ks[-1] if ks else None, "error": None})
