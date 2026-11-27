@@ -44,10 +44,10 @@ def _session():
     return _SESSION
 
 
-def fetch(sym):
+def fetch(sym, rng=None, interval="1d"):
     last = None
     for host in ("query1", "query2"):
-        url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range={RANGE}&interval=1d&events=div%7Csplit&includeAdjustedClose=true"
+        url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range={rng or RANGE}&interval={interval}&events=div%7Csplit&includeAdjustedClose=true"
         for attempt in range(2):
             try:
                 s = _session()
@@ -101,14 +101,35 @@ def main():
             q = (r.get("indicators", {}).get("quote") or [{}])[0]
             adj = (r.get("indicators", {}).get("adjclose") or [{}])[0].get("adjclose") or [None] * len(ts)
             off = (r.get("meta") or {}).get("gmtoffset") or 0
-            rows = {}
+            rows, holes = {}, []
             for t, c, a in zip(ts, q.get("close") or [], adj):
-                if c is None:
-                    continue
                 d = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).date().isoformat()
                 if d == today and not closed_today(market, now):
                     continue
+                if c is None:
+                    holes.append(d)
+                    continue
                 rows[d] = (round(c, 6), round(a if a is not None else c, 6))
+            recent = sorted(h for h in holes if h >= (now.date() - dt.timedelta(days=14)).isoformat())
+            if recent:
+                # Yahoo sometimes leaves a recent daily bar without a close: rebuild it from the hourly bars
+                filled = []
+                try:
+                    h = fetch(sym, rng="1mo", interval="60m")
+                    hoff = (h.get("meta") or {}).get("gmtoffset") or 0
+                    last = {}
+                    for t, c in zip(h.get("timestamp") or [], ((h.get("indicators", {}).get("quote") or [{}])[0].get("close") or [])):
+                        if c is not None:
+                            last[dt.datetime.fromtimestamp(t + hoff, dt.timezone.utc).date().isoformat()] = c
+                    for d in recent:
+                        if d in last:
+                            prev = [k for k in sorted(rows) if k < d]
+                            ratio = (rows[prev[-1]][1] / rows[prev[-1]][0]) if prev and rows[prev[-1]][0] else 1.0
+                            rows[d] = (round(last[d], 6), round(last[d] * ratio, 6)); filled.append(d)
+                except Exception as e:  # noqa
+                    m["hourly_error"] = str(e)[:120]
+                m["filled_from_hourly"] = filled
+                m["holes"] = [d for d in recent if d not in filled]
             path = f"data/{name}.csv"
             old = {}
             if os.path.exists(path):
