@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install curl_cffi
+        run: pip install --quiet curl_cffi
       - name: Fetch closes
         env:
           RANGE: ${{ github.event.inputs.range || '1y' }}

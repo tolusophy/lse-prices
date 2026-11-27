@@ -29,17 +29,43 @@ def read_tickers():
     return out
 
 
+_SESSION = None
+
+
+def _session():
+    """curl_cffi with a browser fingerprint (Yahoo throttles plain clients on cloud IPs); urllib if unavailable."""
+    global _SESSION
+    if _SESSION is None:
+        try:
+            from curl_cffi import requests as cr
+            _SESSION = cr.Session(impersonate="chrome")
+        except Exception:  # noqa
+            _SESSION = False
+    return _SESSION
+
+
 def fetch(sym):
     last = None
     for host in ("query1", "query2"):
         url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range={RANGE}&interval=1d&events=div%7Csplit&includeAdjustedClose=true"
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                    return json.load(r)["chart"]["result"][0]
+                s = _session()
+                if s:
+                    r = s.get(url, timeout=15)
+                    if r.status_code != 200:
+                        raise RuntimeError(f"HTTP {r.status_code} {r.text[:80]!r}")
+                    data = r.json()
+                else:
+                    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
+                        data = json.load(r)
+                res = (data.get("chart") or {}).get("result")
+                if not res:
+                    raise RuntimeError(f"no result: {str((data.get('chart') or {}).get('error'))[:120]}")
+                return res[0]
             except Exception as e:  # noqa
                 last = e
-                time.sleep(2 + 3 * attempt)
+                time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(str(last))
 
 
@@ -54,7 +80,7 @@ def closed_today(market, now):
 
 def main():
     os.makedirs("data", exist_ok=True)
-    now = dt.datetime.utcnow()
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     today = now.date().isoformat()
     meta = {}
     try:
@@ -62,7 +88,12 @@ def main():
     except Exception:
         pass
     ok = bad = 0
-    for name, sym, market in read_tickers():
+    tick = read_tickers()
+    try:
+        fetch(tick[0][1]); print("probe ok", flush=True)
+    except Exception as e:  # noqa
+        print("probe FAILED:", e, flush=True)
+    for name, sym, market in tick:
         m = {"yahoo": sym}
         try:
             r = fetch(sym)
@@ -74,7 +105,7 @@ def main():
             for t, c, a in zip(ts, q.get("close") or [], adj):
                 if c is None:
                     continue
-                d = dt.datetime.utcfromtimestamp(t + off).date().isoformat()
+                d = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).date().isoformat()
                 if d == today and not closed_today(market, now):
                     continue
                 rows[d] = (round(c, 6), round(a if a is not None else c, 6))
@@ -100,9 +131,10 @@ def main():
             m["error"] = str(e)[:200]
             bad += 1
         meta[name] = m
-        time.sleep(0.4)
+        print(f"{name:10s} {sym:12s} {'OK ' + str(m.get('last')) + ' ' + str(m.get('currency')) if not m.get('error') else 'FAIL ' + m['error']}", flush=True)
+        time.sleep(0.3)
     json.dump(meta, open("meta.json", "w"), indent=1, sort_keys=True)
-    open("updated.txt", "w").write(dt.datetime.utcnow().replace(microsecond=0).isoformat() + "Z\n")
+    open("updated.txt", "w").write(dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z\n")
     print(f"ok {ok}, failed {bad}")
     if ok == 0:
         sys.exit(1)
