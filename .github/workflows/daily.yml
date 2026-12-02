@@ -44,4 +44,11 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A data meta.json updated.txt
           git diff --cached --quiet || git commit -m "closes $(date -u +%FT%H:%MZ)"
-          git push
+          # GitHub sometimes answers a push with a 5xx or hangs: retry a few times, 2 minutes each
+          for i in 1 2 3 4; do
+            if timeout 120 git push; then exit 0; fi
+            echo "push attempt $i failed; retrying in $((i * 30))s"
+            sleep $((i * 30))
+            timeout 120 git pull --rebase -X theirs || true
+          done
+          echo "push failed after 4 attempts"; exit 1
