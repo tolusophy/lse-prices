@@ -3,224 +3,160 @@
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree S&P 500 3x Daily Leveraged",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "3USL.L"
  },
  "ARKK": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "ARK Innovation UCITS ETF Class A USD Accumulation",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "ARKK.L"
  },
  "ARKX": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "ARK Space & Defence Innovation UCITS ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "ARKX.L"
  },
  "BNKS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P U.S. Banks ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "BNKS.L"
  },
  "BTEC": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "BTEC.L"
  },
  "CNDX": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
-  "rows": 255,
+  "rows": 256,
   "yahoo": "CNDX.L"
  },
  "COCO": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Cocoa",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "COCO.L"
  },
  "COFF": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Coffee",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "COFF.L"
  },
  "COPA": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Copper",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "COPA.L"
  },
  "CORN": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Corn",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "CORN.L"
  },
  "DAPP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Crypto& Blockchain Innovators ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "DAPP.L"
  },
  "DFNS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Defense ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "DFNS.L"
  },
  "DGRA": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree US Quality Dividend Growth UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "DGRA.L"
  },
  "DOCT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "L&G Healthcare Technology & Innovation ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "DOCT.L"
  },
  "EDOC": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Global X Telemedicine & Digital Health ETF A",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "EDOC.L"
  },
  "FINX": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Global X FinTech UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "FINX.L"
  },
  "FX_GBPUSD": {
@@ -237,448 +173,320 @@
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck S&P Global Mining UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "GDIG.L"
  },
  "GDX": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Gold Miners UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "GDX.L"
  },
  "GLRE": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "State Street SPDR Dow Jones Global Real Estate UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "GLRE.L"
  },
  "GRDU": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "GRDU.L"
  },
  "HEAL": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Healthcare Innovation UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "HEAL.L"
  },
  "IAUP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Gold Producers UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IAUP.L"
  },
  "IBTS": {
   "currency": "GBP",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "IBTS.L"
  },
  "IDBT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "IDBT.L"
  },
  "IDUP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares US Property Yield UCITS ETF USD (Dist)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IDUP.L"
  },
  "IDWP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Developed Markets Property Yield UCITS ETF USD (Dist)",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "IDWP.L"
  },
  "IGLN": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Physical Gold ETC",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IGLN.L"
  },
  "INRG": {
   "currency": "GBp",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "INRG.L"
  },
  "IOGP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Oil & Gas Exploration & Production UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IOGP.L"
  },
  "ISLN": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Physical Silver ETC",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "ISLN.L"
  },
  "ISPY": {
   "currency": "GBp",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "L&G Cyber Security UCITS ETF",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "ISPY.L"
  },
  "IUCD": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Consumer Discretionary Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUCD.L"
  },
  "IUCM": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Communication Sector UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUCM.L"
  },
  "IUCS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Consumer Staples Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUCS.L"
  },
  "IUES": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUES.L"
  },
  "IUFS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Financials Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUFS.L"
  },
  "IUHC": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUHC.L"
  },
  "IUIS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Industrials Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUIS.L"
  },
  "IUIT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUIT.L"
  },
  "IUMS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Materials Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUMS.L"
  },
  "IUUS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares S&P 500 Utilities Sector UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "IUUS.L"
  },
  "JEDI": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Space Innovators UCITS ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "JEDI.L"
  },
  "LITU": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Global X Lithium & Battery Tech UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "LITU.L"
  },
  "LOCK": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Digital Security UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "LOCK.L"
  },
  "LUNR": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [],
   "first": "2026-07-28",
-  "holes": [
-   "2026-12-08"
-  ],
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "name": "Global X Space Tech UCITS ETF",
-  "rows": 94,
+  "rows": 96,
   "yahoo": "LUNR.L"
  },
  "MINE": {
   "currency": "GBP",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Copper Miners UCITS ETF",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "MINE.L"
  },
  "NATO": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "NATO.L"
  },
  "NCLR": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Uranium and Nuclear Energy UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "NCLR.L"
  },
  "NUUR": {
@@ -695,140 +503,100 @@
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2026-06-01",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Electrification and Power Infrastructure UCITS ETF A USD Acc",
-  "rows": 136,
+  "rows": 137,
   "yahoo": "PIKA.L"
  },
  "QNTM": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Quantum Computing UCITS ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "QNTM.L"
  },
  "QQQ3": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "QQQ3.L"
  },
  "QQQS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree NASDAQ 100 3x Daily Short",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "QQQS.L"
  },
  "RARE": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Strategic Metals and Rare Earths Miners UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "RARE.L"
  },
  "RBOT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "RBOT.L"
  },
  "REMX": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Rare Earth and Strategic Metals UCITS ETF A USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "REMX.L"
  },
  "SEMI": {
   "currency": "GBP",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "iShares MSCI Global Semiconductors UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "SEMI.L"
  },
  "SMH": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "VanEck Semiconductor UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "SMH.L"
  },
  "SXLF": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "State Street SPDR S&P U.S. Financials Select Sector UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "SXLF.L"
  },
  "US_ARKK": {
@@ -1455,112 +1223,80 @@
   "currency": "GBp",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree S&P 500 VIX Short-Term Futures 2.25x Daily Leveraged",
-  "rows": 260,
+  "rows": 261,
   "yahoo": "VILX.L"
  },
  "VOLT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Battery Solutions UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "VOLT.L"
  },
  "VWRA": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "VWRA.L"
  },
  "WATT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [],
   "first": "2025-11-27",
-  "holes": [
-   "2026-12-08"
-  ],
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "name": "WisdomTree Battery Metals ETC",
-  "rows": 260,
+  "rows": 262,
   "yahoo": "WATT.L"
  },
  "WBLK": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Blockchain UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WBLK.L"
  },
  "WCBR": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Cybersecurity UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WCBR.L"
  },
  "WCLD": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Cloud Computing UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WCLD.L"
  },
  "WCOA": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Enhanced Commodity UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WCOA.L"
  },
  "WDAF": {
@@ -1570,207 +1306,151 @@
   "filled_from_hourly": [],
   "first": "2026-04-01",
   "holes": [
-   "2026-12-08"
+   "2026-12-09"
   ],
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "name": "WisdomTree Asia Defence UCITS ETF - USD Acc",
-  "rows": 174,
+  "rows": 175,
   "yahoo": "WDAF.L"
  },
  "WDNA": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree BioRevolution UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WDNA.L"
  },
  "WIRE": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2026-03-31",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C",
-  "rows": 176,
+  "rows": 177,
   "yahoo": "WIRE.L"
  },
  "WMGT": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Megatrends UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WMGT.L"
  },
  "WQTM": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WQTM.L"
  },
  "WRNW": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Renewable Energy UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WRNW.L"
  },
  "WSPC": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2026-06-05",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Space Economy UCITS ETF USD Acc",
-  "rows": 132,
+  "rows": 133,
   "yahoo": "WSPC.L"
  },
  "WTAI": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree Artificial Intelligence UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WTAI.L"
  },
  "WTRE": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree New Economy Real Estate UCITS ETF - USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WTRE.L"
  },
  "WTVU": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-12-15",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "WisdomTree US Value UCITS ETF - USD Acc",
-  "rows": 249,
+  "rows": 250,
   "yahoo": "WTVU.L"
  },
  "WUTI": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "State Street SPDR MSCI World Utilities UCITS ETF USD Acc",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "WUTI.L"
  },
  "XLFS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Invesco Financials S&P US Select Sector UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "XLFS.L"
  },
  "XLUS": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Invesco Utilities S&P US Select Sector UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "XLUS.L"
  },
  "XRES": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-27",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Invesco Real Estate S&P US Select Sector UCITS ETF",
-  "rows": 261,
+  "rows": 262,
   "yahoo": "XRES.L"
  },
  "ZAPP": {
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2026-05-18",
-  "holes": [],
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "name": "Global X U.S. Electrification UCITS ETF USD Accumulating",
-  "rows": 145,
+  "rows": 146,
   "yahoo": "ZAPP.L"
  }
 }
