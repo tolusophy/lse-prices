@@ -835,11 +835,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "BTS",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "ARK Innovation ETF",
   "rows": 259,
@@ -849,11 +845,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "BTS",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "ARK Space & Defense Innovation ETF",
   "rows": 259,
@@ -863,11 +855,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Global X Robotics & Artificial Intelligence ETF",
   "rows": 259,
@@ -917,11 +905,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "WisdomTree U.S. Quality Dividend Growth Fund",
   "rows": 259,
@@ -941,11 +925,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Global X FinTech ETF",
   "rows": 259,
@@ -985,11 +965,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Amplify Cybersecurity ETF",
   "rows": 259,
@@ -1079,11 +1055,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Invesco NASDAQ 100 ETF",
   "rows": 259,
@@ -1093,11 +1065,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Defiance Quantum ETF",
   "rows": 259,
@@ -1107,11 +1075,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "iShares Global REIT ETF",
   "rows": 259,
@@ -1131,11 +1095,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "iShares MSCI Global Gold Miners ETF",
   "rows": 259,
@@ -1155,11 +1115,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Global X Defense Tech ETF",
   "rows": 259,
@@ -1269,11 +1225,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Procure Space ETF",
   "rows": 259,
@@ -1313,11 +1265,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "WisdomTree Cybersecurity Fund",
   "rows": 259,
@@ -1327,11 +1275,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "WisdomTree Cloud Computing Fund",
   "rows": 259,
@@ -1341,11 +1285,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "BTS",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "WisdomTree BioRevolution Fund",
   "rows": 259,
@@ -1355,11 +1295,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "BTS",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "WisdomTree Artificial Intelligence and Innovation Fund",
   "rows": 259,
@@ -1399,11 +1335,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "State Street Communication Services Select Sector SPDR ETF",
   "rows": 259,
@@ -1463,11 +1395,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "State Street Real Estate Select Sector SPDR ETF",
   "rows": 259,
@@ -1517,11 +1445,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "NGM",
-  "filled_from_hourly": [
-   "2026-12-08"
-  ],
   "first": "2025-11-26",
-  "holes": [],
   "last": "2026-12-08",
   "name": "Global X U.S. Electrification ETF",
   "rows": 259,
