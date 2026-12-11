@@ -1,8 +1,7 @@
 import datetime as dt
 from curl_cffi import requests as cr
 s = cr.Session(impersonate="chrome")
-CANDS = ["VUAA", "VFEA", "VUKG", "VWCG", "DXJZ", "IJPA", "ICHN", "NDIA", "FLXK", "CSKR", "FLXT", "4BRZ", "CCAU", "IAUS",
-         "IB01", "IBTS", "IBZL", "CSCA", "SAUS", "IDJP", "FLXC", "XCS6", "CSPX", "VWRA"]
+CANDS = ["NCLR", "NUCL", "RARE", "WQTM", "GRDU", "WCOA", "WTRE", "WCBR"]
 for base in CANDS:
     for suf in (".L", ".DE"):
         sym = base + suf

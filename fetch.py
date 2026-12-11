@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Daily closes for the Claude Portfolio Tracker (paper research, not advice).
 
-Reads tickers.txt ("LSE <T>" -> Yahoo <T>.L, "US <T>" -> <T>, "FX GBPUSD" -> GBPUSD=X) and writes
-  data/<T>.csv (LSE), data/US_<T>.csv, data/FX_GBPUSD.csv : date,close,adjclose  (one row per trading day)
+Reads tickers.txt ("LSE <T>" -> Yahoo <T>.L, "XETRA <T>" -> <T>.DE, "US <T>" -> <T>, "FX GBPUSD" -> GBPUSD=X) and writes
+  data/<T>.csv (LSE and XETRA), data/US_<T>.csv, data/FX_GBPUSD.csv : date,close,adjclose  (one row per trading day)
   meta.json : {symbol: {yahoo, currency, exchange, rows, first, last, error}}  and  updated.txt
 Rows dated today (UTC) are dropped unless the market has closed (LSE after 16:35 London, US after 21:05 UTC), so a
 morning run never stores a partial session. Existing CSV rows are kept and updated; nothing is invented.
@@ -22,6 +22,8 @@ def read_tickers():
         kind, t = line.split()[:2]
         if kind == "LSE":
             out.append((t, t + ".L", "LSE"))
+        elif kind == "XETRA":
+            out.append((t, t + ".DE", "XETRA"))
         elif kind == "US":
             out.append(("US_" + t, t, "US"))
         elif kind == "FX":
