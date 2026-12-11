@@ -1,11 +1,21 @@
 import datetime as dt
 from curl_cffi import requests as cr
 s = cr.Session(impersonate="chrome")
-for sym in ["IUCS.L", "VWRA.L", "SEMI.L", "SPY"]:
-    for rng in ["5d", "1mo", "1y"]:
-        r = s.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval=1d&includeAdjustedClose=true", timeout=15).json()["chart"]["result"][0]
-        m = r["meta"]; q = r["indicators"]["quote"][0]
-        rows = list(zip(r.get("timestamp") or [], q.get("close") or []))[-4:]
-        print(sym, rng, "tz", m.get("exchangeTimezoneName"), "off", m.get("gmtoffset"), "rmt", m.get("regularMarketTime"), "rmp", m.get("regularMarketPrice"), "pc", m.get("chartPreviousClose"), flush=True)
-        for t, c in rows:
-            print("   ", t, dt.datetime.fromtimestamp(t, dt.timezone.utc).isoformat(), c, flush=True)
+CANDS = ["VUAA", "VFEA", "VUKG", "VWCG", "DXJZ", "IJPA", "ICHN", "NDIA", "FLXK", "CSKR", "FLXT", "4BRZ", "CCAU", "IAUS",
+         "IB01", "IBTS", "IBZL", "CSCA", "SAUS", "IDJP", "FLXC", "XCS6", "CSPX", "VWRA"]
+for base in CANDS:
+    for suf in (".L", ".DE"):
+        sym = base + suf
+        try:
+            r = s.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1y&interval=1d", timeout=15).json()
+            res = (r.get("chart") or {}).get("result")
+            if not res:
+                print(sym, "NONE", ((r.get("chart") or {}).get("error") or {}).get("code"), flush=True); continue
+            m = res[0]["meta"]; ts = res[0].get("timestamp") or []
+            closes = [c for c in (res[0]["indicators"]["quote"][0].get("close") or []) if c]
+            vols = [v for v in (res[0]["indicators"]["quote"][0].get("volume") or []) if v is not None]
+            print(sym, "|", m.get("currency"), "|", m.get("longName") or m.get("shortName"), "|", m.get("exchangeName"),
+                  "| rows", len(ts), "| first", dt.datetime.fromtimestamp(ts[0], dt.timezone.utc).date() if ts else None,
+                  "| last", closes[-1] if closes else None, "| avgvol", int(sum(vols[-60:]) / max(1, len(vols[-60:]))) if vols else None, flush=True)
+        except Exception as e:
+            print(sym, "ERR", e, flush=True)
