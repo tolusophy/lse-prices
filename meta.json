@@ -1435,11 +1435,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "BTS",
-  "filled_from_hourly": [
-   "2026-12-11"
-  ],
   "first": "2021-12-13",
-  "holes": [],
   "last": "2026-12-11",
   "name": "WisdomTree BioRevolution Fund",
   "rows": 1255,
