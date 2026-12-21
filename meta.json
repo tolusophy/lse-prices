@@ -18,7 +18,8 @@
   "error": null,
   "exchange": "GER",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-21"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -298,9 +299,9 @@
   "error": null,
   "exchange": "CCY",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "GBP/USD",
-  "rows": 1305,
+  "rows": 1306,
   "yahoo": "GBPUSD=X"
  },
  "GDIG": {
@@ -976,9 +977,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ARK Innovation ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "ARKK"
  },
  "US_ARKX": {
@@ -986,9 +987,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ARK Space & Defense Innovation ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "ARKX"
  },
  "US_BOTZ": {
@@ -996,9 +997,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Robotics & Artificial Intelligence ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "BOTZ"
  },
  "US_BSV": {
@@ -1006,9 +1007,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard Short-Term Bond Index Fund ETF Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "BSV"
  },
  "US_COPX": {
@@ -1016,9 +1017,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Copper Miners ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "COPX"
  },
  "US_CORN": {
@@ -1026,9 +1027,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Teucrium Corn Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "CORN"
  },
  "US_CPER": {
@@ -1036,9 +1037,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "United States Copper Index Fund, LP",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "CPER"
  },
  "US_DGRW": {
@@ -1046,9 +1047,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree U.S. Quality Dividend Growth Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "DGRW"
  },
  "US_EDOC": {
@@ -1066,9 +1067,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X FinTech ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "FINX"
  },
  "US_GDX": {
@@ -1076,9 +1077,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Gold Miners ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "GDX"
  },
  "US_GLD": {
@@ -1086,9 +1087,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "SPDR Gold Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "GLD"
  },
  "US_GRID": {
@@ -1096,9 +1097,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "GRID"
  },
  "US_HACK": {
@@ -1106,9 +1107,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Amplify Cybersecurity ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "HACK"
  },
  "US_IBB": {
@@ -1116,9 +1117,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Biotechnology ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "IBB"
  },
  "US_ICLN": {
@@ -1126,9 +1127,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Global Clean Energy ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "ICLN"
  },
  "US_ITA": {
@@ -1136,9 +1137,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares U.S. Aerospace & Defense ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "ITA"
  },
  "US_JXI": {
@@ -1146,9 +1147,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Global Utilities ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "JXI"
  },
  "US_KBE": {
@@ -1156,9 +1157,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR S&P Bank ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "KBE"
  },
  "US_LIT": {
@@ -1166,9 +1167,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Lithium & Battery Tech ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "LIT"
  },
  "US_NLR": {
@@ -1176,9 +1177,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Uranium and Nuclear ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "NLR"
  },
  "US_QQQ": {
@@ -1186,9 +1187,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco QQQ Trust",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "QQQ"
  },
  "US_QQQM": {
@@ -1196,9 +1197,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco NASDAQ 100 ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "QQQM"
  },
  "US_QTUM": {
@@ -1206,9 +1207,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Defiance Quantum ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "QTUM"
  },
  "US_REET": {
@@ -1216,9 +1217,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Global REIT ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "REET"
  },
  "US_REMX": {
@@ -1226,9 +1227,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Rare Earth and Strategic Metals ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "REMX"
  },
  "US_RING": {
@@ -1236,9 +1237,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares MSCI Global Gold Miners ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "RING"
  },
  "US_RSP": {
@@ -1246,9 +1247,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco S&P 500 Equal Weight ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "RSP"
  },
  "US_RWO": {
@@ -1256,9 +1257,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR Dow Jones Global Real Estate ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "RWO"
  },
  "US_SHLD": {
@@ -1266,9 +1267,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2023-09-14",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Defense Tech ETF",
-  "rows": 820,
+  "rows": 821,
   "yahoo": "SHLD"
  },
  "US_SLV": {
@@ -1276,9 +1277,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Silver Trust",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SLV"
  },
  "US_SMH": {
@@ -1286,9 +1287,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Semiconductor ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SMH"
  },
  "US_SOXX": {
@@ -1296,9 +1297,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Semiconductor ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SOXX"
  },
  "US_SPXL": {
@@ -1306,9 +1307,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Direxion Daily S&P500 Bull 3X Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SPXL"
  },
  "US_SPY": {
@@ -1316,9 +1317,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR S&P 500 ETF Trust",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SPY"
  },
  "US_SQQQ": {
@@ -1326,9 +1327,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ProShares UltraPro Short QQQ",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "SQQQ"
  },
  "US_TAN": {
@@ -1336,9 +1337,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco Solar ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "TAN"
  },
  "US_TECL": {
@@ -1346,9 +1347,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Direxion Daily Technology Bull 3X Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "TECL"
  },
  "US_TECS": {
@@ -1356,9 +1357,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Direxion Daily Technology Bear 3X Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "TECS"
  },
  "US_TQQQ": {
@@ -1366,9 +1367,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ProShares UltraPro QQQ",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "TQQQ"
  },
  "US_UFO": {
@@ -1376,9 +1377,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Procure Space ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "UFO"
  },
  "US_UVXY": {
@@ -1386,9 +1387,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ProShares Ultra VIX Short-Term Futures ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "UVXY"
  },
  "US_VNQ": {
@@ -1396,9 +1397,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard Real Estate Index Fund ETF Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "VNQ"
  },
  "US_VT": {
@@ -1406,9 +1407,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard Total World Stock Index Fund ETF Shares",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "VT"
  },
  "US_WCBR": {
@@ -1416,9 +1417,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Cybersecurity Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WCBR"
  },
  "US_WCLD": {
@@ -1426,9 +1427,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Cloud Computing Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WCLD"
  },
  "US_WDNA": {
@@ -1436,9 +1437,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree BioRevolution Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WDNA"
  },
  "US_WTAI": {
@@ -1446,9 +1447,9 @@
   "error": null,
   "exchange": "BTS",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Artificial Intelligence and Innovation Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WTAI"
  },
  "US_WTRE": {
@@ -1456,9 +1457,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree New Economy Real Estate ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WTRE"
  },
  "US_WTV": {
@@ -1466,9 +1467,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree U.S. Value Fund",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "WTV"
  },
  "US_XLB": {
@@ -1476,9 +1477,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Materials Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLB"
  },
  "US_XLC": {
@@ -1486,9 +1487,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Communication Services Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLC"
  },
  "US_XLE": {
@@ -1496,9 +1497,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Energy Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLE"
  },
  "US_XLF": {
@@ -1506,9 +1507,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Financial Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLF"
  },
  "US_XLI": {
@@ -1516,9 +1517,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Industrial Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLI"
  },
  "US_XLK": {
@@ -1526,9 +1527,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Technology Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLK"
  },
  "US_XLP": {
@@ -1536,9 +1537,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Consumer Staples Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLP"
  },
  "US_XLRE": {
@@ -1546,9 +1547,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Real Estate Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLRE"
  },
  "US_XLU": {
@@ -1556,9 +1557,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Utilities Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLU"
  },
  "US_XLV": {
@@ -1566,9 +1567,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Health Care Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLV"
  },
  "US_XLY": {
@@ -1576,9 +1577,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XLY"
  },
  "US_XOP": {
@@ -1586,9 +1587,9 @@
   "error": null,
   "exchange": "PCX",
   "first": "2021-12-13",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "XOP"
  },
  "US_ZAP": {
@@ -1596,9 +1597,9 @@
   "error": null,
   "exchange": "NGM",
   "first": "2024-12-18",
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X U.S. Electrification ETF",
-  "rows": 502,
+  "rows": 503,
   "yahoo": "ZAP"
  },
  "VFEA": {
