@@ -8,9 +8,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree S&P 500 3x Daily Leveraged",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "3USL.L"
  },
  "4BRZ": {
@@ -22,9 +22,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares MSCI Brazil UCITS ETF (DE)",
-  "rows": 1280,
+  "rows": 1281,
   "yahoo": "4BRZ.DE"
  },
  "ARKK": {
@@ -36,9 +36,9 @@
   ],
   "first": "2024-04-22",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ARK Innovation UCITS ETF Class A USD Accumulation",
-  "rows": 676,
+  "rows": 677,
   "yahoo": "ARKK.L"
  },
  "ARKX": {
@@ -50,9 +50,9 @@
   ],
   "first": "2025-11-10",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "ARK Space & Defence Innovation UCITS ETF A USD Acc",
-  "rows": 282,
+  "rows": 283,
   "yahoo": "ARKX.L"
  },
  "BNKS": {
@@ -64,9 +64,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P U.S. Banks ETF",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "BNKS.L"
  },
  "BTEC": {
@@ -78,9 +78,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "BTEC.L"
  },
  "CCAU": {
@@ -92,9 +92,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares VII PLC - iShares MSCI Canada ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "CCAU.L"
  },
  "CNDX": {
@@ -106,9 +106,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
-  "rows": 1260,
+  "rows": 1261,
   "yahoo": "CNDX.L"
  },
  "COCO": {
@@ -120,9 +120,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Cocoa",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "COCO.L"
  },
  "COFF": {
@@ -134,9 +134,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Coffee",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "COFF.L"
  },
  "COPA": {
@@ -148,9 +148,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Copper",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "COPA.L"
  },
  "CORN": {
@@ -162,9 +162,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Corn",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "CORN.L"
  },
  "DAPP": {
@@ -176,9 +176,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Crypto& Blockchain Innovators ETF A USD Acc",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "DAPP.L"
  },
  "DFNS": {
@@ -190,9 +190,9 @@
   ],
   "first": "2023-03-31",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Defense ETF A USD Acc",
-  "rows": 940,
+  "rows": 941,
   "yahoo": "DFNS.L"
  },
  "DGRA": {
@@ -204,9 +204,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree US Quality Dividend Growth UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "DGRA.L"
  },
  "DOCT": {
@@ -218,9 +218,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "L&G Healthcare Technology & Innovation ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "DOCT.L"
  },
  "EDOC": {
@@ -232,9 +232,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Telemedicine & Digital Health ETF A",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "EDOC.L"
  },
  "FINX": {
@@ -246,9 +246,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X FinTech UCITS ETF USD Acc",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "FINX.L"
  },
  "FLXC": {
@@ -260,9 +260,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Franklin FTSE China UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "FLXC.L"
  },
  "FLXK": {
@@ -274,9 +274,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Franklin FTSE Korea UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "FLXK.L"
  },
  "FLXT": {
@@ -288,9 +288,9 @@
   ],
   "first": "2022-03-21",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Franklin FTSE Taiwan UCITS ETF",
-  "rows": 1199,
+  "rows": 1200,
   "yahoo": "FLXT.L"
  },
  "FX_GBPUSD": {
@@ -312,9 +312,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck S&P Global Mining UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "GDIG.L"
  },
  "GDX": {
@@ -326,9 +326,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Gold Miners UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "GDX.L"
  },
  "GLRE": {
@@ -340,9 +340,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR Dow Jones Global Real Estate UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "GLRE.L"
  },
  "GRDU": {
@@ -354,9 +354,9 @@
   ],
   "first": "2022-04-14",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc",
-  "rows": 1181,
+  "rows": 1182,
   "yahoo": "GRDU.L"
  },
  "HEAL": {
@@ -368,9 +368,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Healthcare Innovation UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "HEAL.L"
  },
  "IAUP": {
@@ -382,9 +382,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Gold Producers UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IAUP.L"
  },
  "IAUS": {
@@ -396,9 +396,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares MSCI Australia UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IAUS.L"
  },
  "IB01": {
@@ -410,9 +410,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares $ Treasury Bond 0-1yr UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IB01.L"
  },
  "IBTS": {
@@ -424,9 +424,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-  "rows": 1265,
+  "rows": 1266,
   "yahoo": "IBTS.L"
  },
  "IDBT": {
@@ -438,9 +438,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-  "rows": 1265,
+  "rows": 1266,
   "yahoo": "IDBT.L"
  },
  "IDUP": {
@@ -452,9 +452,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares US Property Yield UCITS ETF USD (Dist)",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "IDUP.L"
  },
  "IDWP": {
@@ -466,9 +466,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Developed Markets Property Yield UCITS ETF USD (Dist)",
-  "rows": 1265,
+  "rows": 1266,
   "yahoo": "IDWP.L"
  },
  "IGLN": {
@@ -480,9 +480,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Physical Gold ETC",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IGLN.L"
  },
  "IJPA": {
@@ -494,9 +494,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IJPA.L"
  },
  "INRG": {
@@ -508,9 +508,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
-  "rows": 1264,
+  "rows": 1265,
   "yahoo": "INRG.L"
  },
  "IOGP": {
@@ -522,9 +522,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Oil & Gas Exploration & Production UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IOGP.L"
  },
  "ISLN": {
@@ -536,9 +536,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Physical Silver ETC",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "ISLN.L"
  },
  "ISPY": {
@@ -550,9 +550,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "L&G Cyber Security UCITS ETF",
-  "rows": 1265,
+  "rows": 1266,
   "yahoo": "ISPY.L"
  },
  "IUCD": {
@@ -564,9 +564,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Consumer Discretionary Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUCD.L"
  },
  "IUCM": {
@@ -578,9 +578,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Communication Sector UCITS ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUCM.L"
  },
  "IUCS": {
@@ -592,9 +592,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Consumer Staples Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUCS.L"
  },
  "IUES": {
@@ -606,9 +606,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUES.L"
  },
  "IUFS": {
@@ -620,9 +620,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Financials Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUFS.L"
  },
  "IUHC": {
@@ -634,9 +634,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUHC.L"
  },
  "IUIS": {
@@ -648,9 +648,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Industrials Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUIS.L"
  },
  "IUIT": {
@@ -662,9 +662,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUIT.L"
  },
  "IUMS": {
@@ -676,9 +676,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Materials Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUMS.L"
  },
  "IUUS": {
@@ -690,9 +690,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares S&P 500 Utilities Sector UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "IUUS.L"
  },
  "JEDI": {
@@ -704,9 +704,9 @@
   ],
   "first": "2022-06-24",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Space Innovators UCITS ETF A USD Acc",
-  "rows": 1135,
+  "rows": 1136,
   "yahoo": "JEDI.L"
  },
  "LITU": {
@@ -718,9 +718,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Lithium & Battery Tech UCITS ETF USD Acc",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "LITU.L"
  },
  "LOCK": {
@@ -732,9 +732,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Digital Security UCITS ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "LOCK.L"
  },
  "LUNR": {
@@ -746,9 +746,9 @@
   ],
   "first": "2026-07-28",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X Space Tech UCITS ETF",
-  "rows": 103,
+  "rows": 104,
   "yahoo": "LUNR.L"
  },
  "MINE": {
@@ -760,9 +760,9 @@
   ],
   "first": "2023-06-21",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Copper Miners UCITS ETF",
-  "rows": 886,
+  "rows": 887,
   "yahoo": "MINE.L"
  },
  "NATO": {
@@ -774,9 +774,9 @@
   ],
   "first": "2023-07-03",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating",
-  "rows": 880,
+  "rows": 881,
   "yahoo": "NATO.L"
  },
  "NCLR": {
@@ -788,9 +788,9 @@
   ],
   "first": "2025-03-10",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Uranium and Nuclear Energy UCITS ETF - USD Acc",
-  "rows": 452,
+  "rows": 453,
   "yahoo": "NCLR.L"
  },
  "NDIA": {
@@ -802,9 +802,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares MSCI India UCITS ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "NDIA.L"
  },
  "NUCL": {
@@ -816,9 +816,9 @@
   ],
   "first": "2023-02-03",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc",
-  "rows": 980,
+  "rows": 981,
   "yahoo": "NUCL.L"
  },
  "NUUR": {
@@ -840,9 +840,9 @@
   ],
   "first": "2026-06-01",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Electrification and Power Infrastructure UCITS ETF A USD Acc",
-  "rows": 144,
+  "rows": 145,
   "yahoo": "PIKA.L"
  },
  "QNTM": {
@@ -854,9 +854,9 @@
   ],
   "first": "2025-05-21",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Quantum Computing UCITS ETF A USD Acc",
-  "rows": 402,
+  "rows": 403,
   "yahoo": "QNTM.L"
  },
  "QQQ3": {
@@ -868,9 +868,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "QQQ3.L"
  },
  "QQQS": {
@@ -882,9 +882,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree NASDAQ 100 3x Daily Short",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "QQQS.L"
  },
  "RARE": {
@@ -896,9 +896,9 @@
   ],
   "first": "2024-04-22",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Strategic Metals and Rare Earths Miners UCITS ETF USD Acc",
-  "rows": 675,
+  "rows": 676,
   "yahoo": "RARE.L"
  },
  "RBOT": {
@@ -910,9 +910,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "RBOT.L"
  },
  "REMX": {
@@ -924,9 +924,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Rare Earth and Strategic Metals UCITS ETF A USD Acc",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "REMX.L"
  },
  "SEMI": {
@@ -938,9 +938,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "iShares MSCI Global Semiconductors UCITS ETF USD Acc",
-  "rows": 1253,
+  "rows": 1254,
   "yahoo": "SEMI.L"
  },
  "SMH": {
@@ -952,9 +952,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "VanEck Semiconductor UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "SMH.L"
  },
  "SXLF": {
@@ -966,9 +966,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR S&P U.S. Financials Select Sector UCITS ETF",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "SXLF.L"
  },
  "US_ARKK": {
@@ -1610,9 +1610,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard FTSE Emerging Markets UCITS ETF USD Accumulation",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "VFEA.L"
  },
  "VILX": {
@@ -1624,9 +1624,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree S&P 500 VIX Short-Term Futures 2.25x Daily Leveraged",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "VILX.L"
  },
  "VOLT": {
@@ -1638,9 +1638,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Battery Solutions UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "VOLT.L"
  },
  "VUAA": {
@@ -1652,9 +1652,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard S&P 500 UCITS ETF USD Accumulation",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "VUAA.L"
  },
  "VUKG": {
@@ -1666,9 +1666,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard FTSE 100 UCITS ETF GBP Accumulation",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "VUKG.L"
  },
  "VWCG": {
@@ -1680,9 +1680,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard FTSE Developed Europe UCITS ETF EUR Accumulation",
-  "rows": 1265,
+  "rows": 1266,
   "yahoo": "VWCG.L"
  },
  "VWRA": {
@@ -1694,9 +1694,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "VWRA.L"
  },
  "WATT": {
@@ -1708,9 +1708,9 @@
   "holes": [
    "2026-12-18"
   ],
-  "last": "2026-12-17",
+  "last": "2026-12-21",
   "name": "WisdomTree Battery Metals ETC",
-  "rows": 1211,
+  "rows": 1212,
   "yahoo": "WATT.L"
  },
  "WBLK": {
@@ -1722,9 +1722,9 @@
   ],
   "first": "2022-09-07",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Blockchain UCITS ETF - USD Acc",
-  "rows": 1084,
+  "rows": 1085,
   "yahoo": "WBLK.L"
  },
  "WCBR": {
@@ -1736,9 +1736,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Cybersecurity UCITS ETF USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "WCBR.L"
  },
  "WCLD": {
@@ -1750,9 +1750,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Cloud Computing UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "WCLD.L"
  },
  "WCOA": {
@@ -1764,9 +1764,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Enhanced Commodity UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "WCOA.L"
  },
  "WDAF": {
@@ -1777,7 +1777,9 @@
    "2026-12-18"
   ],
   "first": "2026-04-01",
-  "holes": [],
+  "holes": [
+   "2026-12-21"
+  ],
   "last": "2026-12-18",
   "name": "WisdomTree Asia Defence UCITS ETF - USD Acc",
   "rows": 183,
@@ -1792,9 +1794,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree BioRevolution UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "WDNA.L"
  },
  "WIRE": {
@@ -1806,9 +1808,9 @@
   ],
   "first": "2026-03-31",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C",
-  "rows": 184,
+  "rows": 185,
   "yahoo": "WIRE.L"
  },
  "WMGT": {
@@ -1820,9 +1822,9 @@
   ],
   "first": "2023-12-05",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Megatrends UCITS ETF USD Acc",
-  "rows": 770,
+  "rows": 771,
   "yahoo": "WMGT.L"
  },
  "WQTM": {
@@ -1834,9 +1836,9 @@
   ],
   "first": "2025-09-05",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
-  "rows": 327,
+  "rows": 328,
   "yahoo": "WQTM.L"
  },
  "WRNW": {
@@ -1848,9 +1850,9 @@
   ],
   "first": "2023-06-06",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Renewable Energy UCITS ETF",
-  "rows": 899,
+  "rows": 900,
   "yahoo": "WRNW.L"
  },
  "WSPC": {
@@ -1862,9 +1864,9 @@
   ],
   "first": "2026-06-05",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Space Economy UCITS ETF USD Acc",
-  "rows": 140,
+  "rows": 141,
   "yahoo": "WSPC.L"
  },
  "WTAI": {
@@ -1876,9 +1878,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree Artificial Intelligence UCITS ETF - USD Acc",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "WTAI.L"
  },
  "WTRE": {
@@ -1890,9 +1892,9 @@
   ],
   "first": "2022-02-07",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree New Economy Real Estate UCITS ETF - USD Acc",
-  "rows": 1230,
+  "rows": 1231,
   "yahoo": "WTRE.L"
  },
  "WTVU": {
@@ -1904,9 +1906,9 @@
   ],
   "first": "2025-12-15",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "WisdomTree US Value UCITS ETF - USD Acc",
-  "rows": 257,
+  "rows": 258,
   "yahoo": "WTVU.L"
  },
  "WUTI": {
@@ -1918,9 +1920,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "State Street SPDR MSCI World Utilities UCITS ETF USD Acc",
-  "rows": 1266,
+  "rows": 1267,
   "yahoo": "WUTI.L"
  },
  "XLFS": {
@@ -1932,9 +1934,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco Financials S&P US Select Sector UCITS ETF",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "XLFS.L"
  },
  "XLUS": {
@@ -1946,9 +1948,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco Utilities S&P US Select Sector UCITS ETF",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "XLUS.L"
  },
  "XRES": {
@@ -1960,9 +1962,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Invesco Real Estate S&P US Select Sector UCITS ETF",
-  "rows": 1267,
+  "rows": 1268,
   "yahoo": "XRES.L"
  },
  "ZAPP": {
@@ -1974,9 +1976,9 @@
   ],
   "first": "2026-05-18",
   "holes": [],
-  "last": "2026-12-18",
+  "last": "2026-12-21",
   "name": "Global X U.S. Electrification UCITS ETF USD Accumulating",
-  "rows": 153,
+  "rows": 154,
   "yahoo": "ZAPP.L"
  }
 }
