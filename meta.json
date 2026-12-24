@@ -4,7 +4,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -18,7 +19,8 @@
   "error": null,
   "exchange": "GER",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -32,7 +34,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2024-04-22",
   "holes": [],
@@ -46,7 +49,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2025-11-10",
   "holes": [],
@@ -61,7 +65,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -76,7 +81,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -91,7 +97,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -106,7 +113,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -121,7 +129,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -136,7 +145,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -151,7 +161,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -166,7 +177,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -181,7 +193,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -196,7 +209,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2023-03-31",
   "holes": [],
@@ -210,7 +224,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -225,7 +240,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -240,7 +256,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -255,7 +272,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -270,7 +288,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -285,7 +304,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -300,7 +320,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2022-03-21",
   "holes": [],
@@ -314,9 +335,9 @@
   "error": null,
   "exchange": "CCY",
   "first": "2021-12-13",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "name": "GBP/USD",
-  "rows": 1307,
+  "rows": 1308,
   "yahoo": "GBPUSD=X"
  },
  "GDIG": {
@@ -325,7 +346,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -340,7 +362,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -355,7 +378,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -370,7 +394,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2022-04-14",
   "holes": [],
@@ -385,7 +410,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -400,7 +426,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -415,7 +442,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -430,7 +458,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -445,7 +474,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -460,7 +490,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -475,7 +506,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -490,7 +522,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -505,7 +538,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -520,7 +554,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -535,7 +570,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -550,7 +586,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -565,7 +602,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -580,7 +618,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -595,7 +634,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -610,7 +650,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -625,7 +666,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -640,7 +682,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -655,7 +698,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -670,7 +714,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -685,7 +730,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -700,7 +746,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -715,7 +762,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -730,7 +778,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -745,7 +794,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2022-06-24",
   "holes": [],
@@ -760,7 +810,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -775,7 +826,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -789,7 +841,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2026-07-28",
   "holes": [],
@@ -804,7 +857,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2023-06-21",
   "holes": [],
@@ -819,7 +873,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2023-07-03",
   "holes": [],
@@ -833,7 +888,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2025-03-10",
   "holes": [],
@@ -848,7 +904,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -863,7 +920,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2023-02-03",
   "holes": [],
@@ -888,7 +946,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2026-06-01",
   "holes": [],
@@ -903,7 +962,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2025-05-21",
   "holes": [],
@@ -917,7 +977,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -931,7 +992,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -945,7 +1007,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2024-04-22",
   "holes": [],
@@ -960,7 +1023,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -975,7 +1039,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -990,7 +1055,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1005,7 +1071,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1020,7 +1087,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1034,7 +1102,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1048,7 +1116,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1062,7 +1130,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1076,7 +1144,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1090,7 +1158,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1104,7 +1172,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1118,7 +1186,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1132,7 +1200,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1156,7 +1224,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1170,7 +1238,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1184,7 +1252,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1198,7 +1266,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1212,7 +1280,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1226,7 +1294,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1240,7 +1308,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1254,7 +1322,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1267,11 +1335,7 @@
   "currency": "USD",
   "error": null,
   "exchange": "PCX",
-  "filled_from_hourly": [
-   "2026-12-22"
-  ],
   "first": "2021-12-13",
-  "holes": [],
   "last": "2026-12-23",
   "name": "iShares Global Utilities ETF",
   "rows": 1263,
@@ -1282,7 +1346,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1296,7 +1360,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1310,7 +1374,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1324,7 +1388,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1338,7 +1402,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1352,7 +1416,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1366,7 +1430,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1380,7 +1444,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1394,7 +1458,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1408,7 +1472,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1422,7 +1486,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1436,7 +1500,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2023-09-14",
   "holes": [],
@@ -1450,7 +1514,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1464,7 +1528,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1478,7 +1542,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1492,7 +1556,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1506,7 +1570,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1520,7 +1584,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1534,7 +1598,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1548,7 +1612,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1562,7 +1626,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1576,7 +1640,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1590,7 +1654,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1604,7 +1668,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1618,7 +1682,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1632,7 +1696,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1646,7 +1710,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1660,7 +1724,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1674,7 +1738,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1688,7 +1752,7 @@
   "error": null,
   "exchange": "BTS",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1702,7 +1766,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1716,7 +1780,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1730,7 +1794,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1744,7 +1808,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1758,7 +1822,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1772,7 +1836,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1786,7 +1850,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1800,7 +1864,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1814,7 +1878,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1828,7 +1892,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1842,7 +1906,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1856,7 +1920,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1870,7 +1934,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1884,7 +1948,7 @@
   "error": null,
   "exchange": "PCX",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1898,7 +1962,7 @@
   "error": null,
   "exchange": "NGM",
   "filled_from_hourly": [
-   "2026-12-22"
+   "2026-12-23"
   ],
   "first": "2024-12-18",
   "holes": [],
@@ -1913,7 +1977,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1927,7 +1992,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1941,7 +2007,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1956,7 +2023,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1971,7 +2039,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1986,7 +2055,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2001,7 +2071,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2014,7 +2085,9 @@
   "currency": "USD",
   "error": null,
   "exchange": "LSE",
-  "filled_from_hourly": [],
+  "filled_from_hourly": [
+   "2026-12-23"
+  ],
   "first": "2022-03-03",
   "holes": [
    "2026-12-18"
@@ -2029,7 +2102,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2022-09-07",
   "holes": [],
@@ -2043,7 +2117,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2057,7 +2132,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2071,7 +2147,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2102,7 +2179,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2116,7 +2194,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2026-03-31",
   "holes": [],
@@ -2130,7 +2209,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2023-12-05",
   "holes": [],
@@ -2144,7 +2224,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2025-09-05",
   "holes": [],
@@ -2158,7 +2239,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2023-06-06",
   "holes": [],
@@ -2173,7 +2255,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2026-06-05",
   "holes": [],
@@ -2187,7 +2270,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2201,7 +2285,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2022-02-07",
   "holes": [],
@@ -2215,7 +2300,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2025-12-15",
   "holes": [],
@@ -2230,7 +2316,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2244,7 +2331,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2258,7 +2346,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2272,7 +2361,8 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-23"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2287,7 +2377,8 @@
   "exchange": "LSE",
   "filled_from_hourly": [
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first": "2026-05-18",
   "holes": [],
