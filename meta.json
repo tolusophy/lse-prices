@@ -313,10 +313,14 @@
   "currency": "USD",
   "error": null,
   "exchange": "CCY",
+  "filled_from_hourly": [
+   "2026-12-25"
+  ],
   "first": "2021-12-13",
-  "last": "2026-12-24",
+  "holes": [],
+  "last": "2026-12-25",
   "name": "GBP/USD",
-  "rows": 1309,
+  "rows": 1310,
   "yahoo": "GBPUSD=X"
  },
  "GDIG": {
