@@ -1,0 +1,74 @@
+# Long-Term Value universe (US-listed). One per line: TICKER name. Agents research the UCITS twins.
+VT Vanguard Total World Stock
+VOO Vanguard S&P 500
+# countries
+EWJ iShares MSCI Japan
+EWU iShares MSCI United Kingdom
+EWG iShares MSCI Germany
+EWQ iShares MSCI France
+EWI iShares MSCI Italy
+EWP iShares MSCI Spain
+EWL iShares MSCI Switzerland
+EWN iShares MSCI Netherlands
+EWD iShares MSCI Sweden
+EWC iShares MSCI Canada
+EWA iShares MSCI Australia
+EWS iShares MSCI Singapore
+EWH iShares MSCI Hong Kong
+MCHI iShares MSCI China
+EWY iShares MSCI South Korea
+EWT iShares MSCI Taiwan
+INDA iShares MSCI India
+EWZ iShares MSCI Brazil
+EWW iShares MSCI Mexico
+ECH iShares MSCI Chile
+EZA iShares MSCI South Africa
+EPOL iShares MSCI Poland
+TUR iShares MSCI Turkey
+KSA iShares MSCI Saudi Arabia
+UAE iShares MSCI UAE
+EIDO iShares MSCI Indonesia
+THD iShares MSCI Thailand
+EWM iShares MSCI Malaysia
+EPHE iShares MSCI Philippines
+VNM VanEck Vietnam
+GREK Global X MSCI Greece
+ARGT Global X MSCI Argentina
+EIS iShares MSCI Israel
+VGK Vanguard FTSE Europe
+EEM iShares MSCI Emerging Markets
+# sectors (US, SPDR) and global sectors (iShares)
+XLK Technology Select Sector SPDR
+XLV Health Care Select Sector SPDR
+XLF Financial Select Sector SPDR
+XLE Energy Select Sector SPDR
+XLY Consumer Discretionary Select Sector SPDR
+XLP Consumer Staples Select Sector SPDR
+XLI Industrial Select Sector SPDR
+XLU Utilities Select Sector SPDR
+XLC Communication Services Select Sector SPDR
+XLB Materials Select Sector SPDR
+XLRE Real Estate Select Sector SPDR
+IXN iShares Global Tech
+IXJ iShares Global Healthcare
+IXG iShares Global Financials
+IXC iShares Global Energy
+RXI iShares Global Consumer Discretionary
+KXI iShares Global Consumer Staples
+EXI iShares Global Industrials
+JXI iShares Global Utilities
+IXP iShares Global Comm Services
+MXI iShares Global Materials
+SMH VanEck Semiconductor
+GRID First Trust Smart Grid Infrastructure
+COPX Global X Copper Miners
+# commodities
+IAU iShares Gold Trust
+GLDM SPDR Gold MiniShares
+GLD SPDR Gold Shares
+PDBC Invesco Optimum Yield Diversified Commodity
+BCI abrdn Bloomberg All Commodity Strategy K-1 Free
+CMDY iShares Bloomberg Roll Select Commodity
+DBC Invesco DB Commodity Index Tracking
+GSG iShares S&P GSCI Commodity-Indexed Trust
+COMT iShares GSCI Commodity Dynamic Roll

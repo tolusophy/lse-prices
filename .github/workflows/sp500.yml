@@ -1,0 +1,41 @@
+name: sp500 and value universe
+on:
+  schedule:
+    - cron: "15 22 * * 1-5"   # 22:15 UTC: after the US close (and after the 21:30 daily run)
+  push:
+    paths:
+      - "ltv_etfs.txt"
+      - "sp500.py"
+      - ".github/workflows/sp500.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-closes
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install curl_cffi
+        run: pip install --quiet curl_cffi
+      - name: Fetch
+        run: python3 sp500.py
+      - name: Commit
+        run: |
+          git config user.name "lse-prices bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data/ltv
+          git diff --cached --quiet || git commit -m "sp500 + value universe $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4; do
+            if timeout 120 git push; then exit 0; fi
+            echo "push attempt $i failed; retrying in $((i * 30))s"
+            sleep $((i * 30))
+            timeout 120 git pull --rebase -X theirs || true
+          done
+          echo "push failed after 4 attempts"; exit 1
