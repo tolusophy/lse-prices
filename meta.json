@@ -22,9 +22,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-23",
+  "last": "2026-12-28",
   "name": "iShares MSCI Brazil UCITS ETF (DE)",
-  "rows": 1283,
+  "rows": 1284,
   "yahoo": "4BRZ.DE"
  },
  "ARKK": {
@@ -60,8 +60,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -75,14 +74,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "BTEC.L"
  },
  "CCAU": {
@@ -90,14 +88,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares VII PLC - iShares MSCI Canada ETF USD Acc",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "CCAU.L"
  },
  "CNDX": {
@@ -105,14 +102,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
-  "rows": 1264,
+  "rows": 1265,
   "yahoo": "CNDX.L"
  },
  "COCO": {
@@ -120,8 +116,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -135,8 +130,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -150,8 +144,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -165,8 +158,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -180,8 +172,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -195,14 +186,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2023-03-31",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "VanEck Defense ETF A USD Acc",
-  "rows": 944,
+  "rows": 945,
   "yahoo": "DFNS.L"
  },
  "DGRA": {
@@ -224,8 +214,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -239,8 +228,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -254,8 +242,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -269,8 +256,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -284,8 +270,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -299,8 +284,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2022-03-21",
   "holes": [],
@@ -328,8 +312,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -343,14 +326,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "VanEck Gold Miners UCITS ETF",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "GDX.L"
  },
  "GLRE": {
@@ -358,14 +340,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "State Street SPDR Dow Jones Global Real Estate UCITS ETF",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "GLRE.L"
  },
  "GRDU": {
@@ -373,8 +354,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2022-04-14",
   "holes": [],
@@ -388,14 +368,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Healthcare Innovation UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "HEAL.L"
  },
  "IAUP": {
@@ -403,14 +382,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Gold Producers UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IAUP.L"
  },
  "IAUS": {
@@ -418,8 +396,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -433,14 +410,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares $ Treasury Bond 0-1yr UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IB01.L"
  },
  "IBTS": {
@@ -448,8 +424,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -463,14 +438,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-  "rows": 1269,
+  "rows": 1270,
   "yahoo": "IDBT.L"
  },
  "IDUP": {
@@ -478,8 +452,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -493,14 +466,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Developed Markets Property Yield UCITS ETF USD (Dist)",
-  "rows": 1269,
+  "rows": 1270,
   "yahoo": "IDWP.L"
  },
  "IGLN": {
@@ -508,8 +480,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -523,14 +494,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IJPA.L"
  },
  "INRG": {
@@ -538,8 +508,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -553,14 +522,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Oil & Gas Exploration & Production UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IOGP.L"
  },
  "ISLN": {
@@ -568,8 +536,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -583,8 +550,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -598,14 +564,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares S&P 500 Consumer Discretionary Sector UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IUCD.L"
  },
  "IUCM": {
@@ -613,8 +578,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -628,14 +592,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares S&P 500 Consumer Staples Sector UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IUCS.L"
  },
  "IUES": {
@@ -643,14 +606,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IUES.L"
  },
  "IUFS": {
@@ -658,8 +620,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -673,14 +634,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IUHC.L"
  },
  "IUIS": {
@@ -688,8 +648,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -703,14 +662,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "IUIT.L"
  },
  "IUMS": {
@@ -718,8 +676,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -733,8 +690,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -748,8 +704,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2022-06-24",
   "holes": [],
@@ -763,8 +718,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -778,14 +732,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Digital Security UCITS ETF USD Acc",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "LOCK.L"
  },
  "LUNR": {
@@ -807,8 +760,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2023-06-21",
   "holes": [],
@@ -822,8 +774,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2023-07-03",
   "holes": [],
@@ -851,8 +802,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -866,8 +816,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2023-02-03",
   "holes": [],
@@ -891,8 +840,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2026-06-01",
   "holes": [],
@@ -906,8 +854,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2025-05-21",
   "holes": [],
@@ -953,9 +900,9 @@
   ],
   "first": "2024-04-22",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "WisdomTree Strategic Metals and Rare Earths Miners UCITS ETF USD Acc",
-  "rows": 679,
+  "rows": 680,
   "yahoo": "RARE.L"
  },
  "RBOT": {
@@ -963,14 +910,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "RBOT.L"
  },
  "REMX": {
@@ -978,8 +924,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -993,8 +938,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1008,14 +952,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "VanEck Semiconductor UCITS ETF",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "SMH.L"
  },
  "SXLF": {
@@ -1023,14 +966,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "State Street SPDR S&P U.S. Financials Select Sector UCITS ETF",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "SXLF.L"
  },
  "US_ARKK": {
@@ -1668,14 +1610,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "Vanguard FTSE Emerging Markets UCITS ETF USD Accumulation",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "VFEA.L"
  },
  "VILX": {
@@ -1711,14 +1652,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "Vanguard S&P 500 UCITS ETF USD Accumulation",
-  "rows": 1270,
+  "rows": 1271,
   "yahoo": "VUAA.L"
  },
  "VUKG": {
@@ -1726,8 +1666,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1741,14 +1680,13 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "Vanguard FTSE Developed Europe UCITS ETF EUR Accumulation",
-  "rows": 1269,
+  "rows": 1270,
   "yahoo": "VWCG.L"
  },
  "VWRA": {
@@ -1756,8 +1694,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -1831,9 +1768,9 @@
   ],
   "first": "2021-12-13",
   "holes": [],
-  "last": "2026-12-24",
+  "last": "2026-12-28",
   "name": "WisdomTree Enhanced Commodity UCITS ETF - USD Acc",
-  "rows": 1271,
+  "rows": 1272,
   "yahoo": "WCOA.L"
  },
  "WDAF": {
@@ -1844,12 +1781,10 @@
    "2026-12-18"
   ],
   "first": "2026-04-01",
-  "holes": [
-   "2026-12-21"
-  ],
+  "holes": [],
   "last": "2026-12-24",
   "name": "WisdomTree Asia Defence UCITS ETF - USD Acc",
-  "rows": 186,
+  "rows": 187,
   "yahoo": "WDAF.L"
  },
  "WDNA": {
@@ -1927,8 +1862,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2026-06-05",
   "holes": [],
@@ -1984,8 +1918,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2021-12-13",
   "holes": [],
@@ -2041,8 +1974,7 @@
   "error": null,
   "exchange": "LSE",
   "filled_from_hourly": [
-   "2026-12-18",
-   "2026-12-21"
+   "2026-12-18"
   ],
   "first": "2026-05-18",
   "holes": [],
